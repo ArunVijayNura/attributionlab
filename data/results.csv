@@ -1,0 +1,13 @@
+world,method,usual_cut,picks_right_cut,saved,orders_lost,brand_cost_per_order
+free_rider,first_click,brand_search,1.0,2705.16,32.75,21.97
+free_rider,last_click,social,0.0,6503.64,189.3,2.11
+free_rider,linear,social,0.0,6503.64,189.3,4.99
+free_rider,position_based,social,0.0,6503.64,189.3,4.33
+free_rider,time_decay,social,0.0,6503.64,189.3,3.9
+free_rider,truth,brand_search,1.0,2705.16,32.75,84.98
+works,first_click,brand_search,0.0,2705.16,672.35,13.84
+works,last_click,social,1.0,6503.64,240.05,1.42
+works,linear,social,1.0,6503.64,240.05,3.3
+works,position_based,social,1.0,6503.64,240.05,2.88
+works,time_decay,social,1.0,6503.64,240.05,2.59
+works,truth,social,1.0,6503.64,240.05,3.96
