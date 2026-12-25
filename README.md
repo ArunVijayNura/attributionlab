@@ -2,6 +2,8 @@
 
 **Which channel would you cut?** The same clicks and orders, credited five ways in SQL, next to the one thing real data never shows: the truth.
 
+**[▶ Try it live](https://attributionlab.streamlit.app/)** · [![CI](https://github.com/ArunVijayNura/attributionlab/actions/workflows/ci.yml/badge.svg)](https://github.com/ArunVijayNura/attributionlab/actions/workflows/ci.yml)
+
 ![Last click against the truth](docs/img/cut.png)
 
 > Last click says brand search costs **$2** per order, one of the best deals in the account. In this shop the true cost is **$70**, the worst. Most of those buyers were coming anyway.
