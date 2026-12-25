@@ -6,7 +6,7 @@ with tidy as (
         user_id,
         ts,
         event,
-        coalesce(lower(trim(channel)), 'direct') as channel
+        coalesce(lower(trim(cast(channel as varchar))), 'direct') as channel
     from raw_events
     where user_id is not null
     -- The tracker sometimes sends an event twice.

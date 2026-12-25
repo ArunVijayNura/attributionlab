@@ -48,7 +48,7 @@ git clone https://github.com/ArunVijayNura/attributionlab && cd attributionlab
 pip install -e ".[app,dev]"
 python -m attributionlab.pipeline    # builds warehouse.duckdb and prints the reports
 streamlit run app/app.py             # make the cut yourself
-pytest                               # 12 tests, most on tables small enough to check by hand
+pytest                               # 13 tests, most on tables small enough to check by hand
 ```
 
 After the first command you can open `warehouse.duckdb` in any DuckDB client and write your own queries.

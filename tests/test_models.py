@@ -71,6 +71,12 @@ def test_a_gap_over_thirty_minutes_starts_a_session():
     assert con.execute("select session_no, events from sessions order by 1").fetchall() == [(1, 2), (2, 1)]
 
 
+def test_a_file_with_no_channel_names_still_works():
+    t = tables([(1, "a", day(0), None, "visit")])
+    t["raw_events"]["channel"] = pd.Series([None], dtype="Int32")  # how some pandas versions hand over an empty column
+    assert build(tables=t).execute("select channel from events").fetchall() == [("direct",)]
+
+
 def test_checks_catch_a_broken_table():
     con = duckdb.connect()
     load(con, tables(THREE))
